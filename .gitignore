@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.test-output/
+next-env.d.ts
+*.tsbuildinfo
+ExamPlan.xlsx
+ExamPlan.xlsm
+backup/
+*.tmp
